@@ -6,7 +6,7 @@
 //      (path, title, description, share card), and the static files Astro copied (social cards, the data file, icons)
 //      become the `public` directory that Papyrus publishes verbatim;
 //   3. esbuild bundles the browser scripts (assets/page.js on every page, assets/islands.js with the Charts island);
-//   4. `papyrus ops content project --all` writes the site into dist/: head, header, footer, sitemap, robots.txt, 404
+//   4. `python -m papyrus.site_build project-fixture` (Papyrus `system pages project --all`) writes the site into dist/: head, header, footer, sitemap, robots.txt, 404
 //      page, Markdown twins and llms.txt, around the fragments (web/hooks.py `main`);
 //   5. the legacy redirect pages are added (scripts/legacy-redirects.mjs).
 //
